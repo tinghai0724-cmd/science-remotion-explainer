@@ -1,0 +1,4 @@
+interface:
+  display_name: "科学 Remotion 科普视频"
+  short_description: "用 Remotion 制作经过渲染验证的科学解释短视频"
+  default_prompt: "Use $science-remotion-explainer to turn my topic or existing Remotion project into a verified science explainer video and reusable source."
